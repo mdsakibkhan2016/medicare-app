@@ -1,8 +1,8 @@
 {
-  "latestVersionCode": 1,
+  "latestVersionCode": 100,
   "latestVersionName": "1.0.0",
-  "updatedAt": "2026-12-27 12:00 PM",
-  "notes_bn": "MediCare অ্যাপের প্রথম রিলিজ।",
-  "notes_en": "Initial release of the MediCare app.",
-  "apkUrl": "https://github.com/mdsakibkhan2016/medicare-app/releases/latest/download/MediCare.apk"
+  "apkUrl": "https://github.com/mdsakibkhan2016/medicare-app/releases/latest/download/MediCare-Pro.apk",
+  "notes_bn": "🎉 MediCare v1.0.0 অফিসিয়াল লঞ্চ!\n• ২৫,০০০+ বাংলাদেশি ওষুধের অফলাইন ডেটাবেস\n• AI প্রেসক্রিপশন স্ক্যানার ও নির্ভুল নাম যাচাই\n• ওষুধ কেনার হিসাব, ১০% ডিসকাউন্ট ও দৈনিক খরচের মিম কার্ড",
+  "notes_en": "🎉 MediCare v1.0.0 Official Launch!\n• 25,000+ offline Bangladesh medicines database\n• AI Prescription Scanner with handwriting verification\n• Medicine Cost Calculator, 10% discount & Daily Cost Meme Card",
+  "forceUpdate": false
 }
