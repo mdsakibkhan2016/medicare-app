@@ -1,9 +1,9 @@
 {
-  "latestVersionCode": 104,
-  "latestVersionName": "1.0.4",
+  "latestVersionCode": 105,
+  "latestVersionName": "1.0.5",
   "apkUrl": "https://github.com/mdsakibkhan2016/medicare-app/releases/latest/download/MediCare-Pro.apk",
-  "notes_bn": "✨ MediCare v1.0.4 আপডেট!\n• নতুন ফিচার: অনুমতি-ভিত্তিক ফ্যামিলি ম্যানেজমেন্ট — বাবা-মা বা পরিবারের সদস্যের ইউজার আইডি দিয়ে যুক্ত হয়ে দূর থেকে ওষুধ, সময় ও ডাক্তারের পরামর্শ পরিচালনা করুন\n• লাইভ ডোজ মনিটরিং — বাবা-মা নিজে «খেয়েছি ✓» চাপলেন নাকি ক্লিক না করেই অটো স্টক কাটা হলো তা রিয়েল-টাইম দেখুন\n• বয়স্কদের জন্য ভুল-প্রতিরোধ সেফটি লক ও সবার জন্য ৩-ধাপের লগ আউট সুরক্ষা\n• «ডাক্তারের পরামর্শ ও খাদ্যতালিকা» এখন পরিচ্ছন্নভাবে সাইড মেনুতে যুক্ত হয়েছে",
-  "notes_en": "✨ MediCare v1.0.4 Update!\n• New: Consent-Based Family Management — link elderly parents' accounts via User ID to remotely manage medicines, schedules & Doctor's Advice (with strict alarm isolation)\n• Live Dose Compliance — see in real time whether parents confirmed «Take Dose ✓» themselves or missed and auto-deducted\n• Elderly Safety Lock to prevent accidental medicine deletion + 3-Step Logout Protection Guard for all users\n• Doctor's Advice & Diet moved cleanly into the Side Drawer",
+  "notes_bn": "✨ MediCare v1.0.5 আপডেট!\n• ১-ক্লিক অ্যাডমিন অ্যাপ্রুভাল আপডেট সিস্টেম — অ্যাডমিন অ্যাপ্রুভ করলেই কেবল নতুন আপডেট সবার কাছে যাবে\n• আপডেট বা ফোন রিস্টার্টের পরও আপনার সেট করা সব ওষুধের অ্যালার্ম সময় একদম অপরিবর্তিত থাকবে\n• নতুন ফোনে লগইন করলেই সব ওষুধ, হিসাব, পরামর্শ ও অ্যালার্ম স্বয়ংক্রিয়ভাবে ক্লাউড থেকে রিস্টোর হবে\n• শেয়ার কার্ডের সব ডিজাইন থেকে ১০% কমিশন/ছাড় সরিয়ে আরও পরিচ্ছন্ন দৈনিক, সাপ্তাহিক, মাসিক ও বাৎসরিক খরচের কার্ড যুক্ত করা হয়েছে",
+  "notes_en": "✨ MediCare v1.0.5 Update!\n• One-tap Admin-approved release gate — updates roll out to users only after Admin approval\n• Saved alarm schedules stay preserved automatically across app updates and device reboots\n• Full cloud backup & instant alarm restore when signing in on a new device\n• Removed 10% commission/discount lines from all 5 daily medicine & cost share cards for cleaner daily, weekly, monthly & yearly totals",
   "updatedAt": "2026-12-30",
   "forceUpdate": false
 }
