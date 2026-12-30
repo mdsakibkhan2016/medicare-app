@@ -1,9 +1,9 @@
 {
-  "latestVersionCode": 102,
-  "latestVersionName": "1.0.2",
+  "latestVersionCode": 103,
+  "latestVersionName": "1.0.3",
   "apkUrl": "https://github.com/mdsakibkhan2016/medicare-app/releases/latest/download/MediCare-Pro.apk",
-  "notes_bn": "✨ MediCare v1.0.2 আপডেট!\n• স্থায়ী সাইনিং সিস্টেম — এই ভার্সনটি ইনস্টলের পর ভবিষ্যতের সব আপডেট সরাসরি 'Update' হয়ে যাবে (আনইন্সটল লাগবে না)\n• বাংলায় ওষুধ খাওয়ার বাটনে সহজ 'খেয়েছি ✓' লেখা ফিরিয়ে আনা হয়েছে\n• ভয়েস অ্যালার্মে ওষুধের নাম আর অক্ষর ভেঙে পড়বে না — একসাথে স্পষ্ট বাংলা উচ্চারণে বলবে\n• অফলাইনে ক্লাউড সিঙ্ক এরর ফিক্স ও আরও স্মুথ পারফরম্যান্স",
-  "notes_en": "✨ MediCare v1.0.2 Update!\n• Permanent release signing — future updates install directly in-place without uninstalling\n• Restored familiar Bangla 'খেয়েছি ✓' button (English remains 'Take Dose ✓')\n• Natural whole-word medicine name pronunciation in voice reminders (no more letter-by-letter spelling)\n• Smoother offline Firestore cache fallback",
+  "notes_bn": "✨ MediCare v1.0.3 আপডেট!\n• নতুন ফিচার: ডাক্তারের পরামর্শ ও খাদ্যতালিকা ভয়েস রিমাইন্ডার — কী খাবেন / কী খাবেন না লিখে রাখুন (রোগী ও অ্যাডমিন উভয়েই সেট করতে পারবেন), ডিফল্ট দুপুর ২:৩৫-এ বা নিজের পছন্দের সময়ে ভয়েসে শোনাবে\n• সম্পূর্ণ নতুন ও প্রফেশনাল প্রাইভেসি পলিসি এবং ডেভেলপার নীতিমালা (ছবি/প্রেসক্রিপশন স্ক্যান সতর্কবার্তা ও অংশভিত্তিক বিস্তারিত বিবরণসহ)\n• স্থায়ী সাইনিং সিস্টেম ও ভয়েস উচ্চারণ আরও উন্নত করা হয়েছে",
+  "notes_en": "✨ MediCare v1.0.3 Update!\n• New: Daily Doctor's Advice & Diet Voice Reminder (editable by both patient & admin, defaults to 2:35 PM or any custom time)\n• Upgraded section-by-section Privacy Policy & Developer Policy with clear camera/prescription photo privacy & verification notices\n• Permanent release signing & smooth voice pronunciation improvements",
   "updatedAt": "2026-12-30",
   "forceUpdate": false
 }
