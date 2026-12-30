@@ -1,9 +1,9 @@
 {
-  "latestVersionCode": 101,
-  "latestVersionName": "1.0.1",
+  "latestVersionCode": 102,
+  "latestVersionName": "1.0.2",
   "apkUrl": "https://github.com/mdsakibkhan2016/medicare-app/releases/latest/download/MediCare-Pro.apk",
-  "notes_bn": "✨ MediCare v1.0.1 আপডেট!\n• স্টকে ওষুধ যোগ/AI স্ক্যান ড্রপডাউন বন্ধ রাখলে স্থায়ীভাবে বন্ধ থাকবে\n• অপশনাল/জরুরি ওষুধ চোখের আইকনে লুকানো থাকবে — ট্যাপ না করলে নাম দেখাবে না\n• ওষুধের স্টক ৩ দিন বা কম বাকি থাকলে স্বয়ংক্রিয় নোটিফিকেশন সতর্কতা\n• ফোনের বড় ফন্ট/জুম থাকলেও পুরো অ্যাপে লেখা ভাঙবে না\n• কেনার হিসাবেই একই জেনেরিকের যেকোনো কোম্পানির ব্র্যান্ড বদলে দাম ও লিস্ট শেয়ার (দাম হাইড ও কাস্টম মোডসহ)",
-  "notes_en": "✨ MediCare v1.0.1 Update!\n• Stock tab Add/AI Scan dropdown stays permanently closed until opened\n• Optional/SOS medicines hidden behind an Eye-icon toggle in Today & Stock tabs\n• Automatic 3-day low-stock notifications naming medicines running out\n• Large system font & senior display zoom layout protection across the app\n• Instant same-generic Brand Swap inside Shopping Calculator plus Hide Prices & Custom Mode",
-  "updatedAt": "2026-12-29",
+  "notes_bn": "✨ MediCare v1.0.2 আপডেট!\n• স্থায়ী সাইনিং সিস্টেম — এই ভার্সনটি ইনস্টলের পর ভবিষ্যতের সব আপডেট সরাসরি 'Update' হয়ে যাবে (আনইন্সটল লাগবে না)\n• বাংলায় ওষুধ খাওয়ার বাটনে সহজ 'খেয়েছি ✓' লেখা ফিরিয়ে আনা হয়েছে\n• ভয়েস অ্যালার্মে ওষুধের নাম আর অক্ষর ভেঙে পড়বে না — একসাথে স্পষ্ট বাংলা উচ্চারণে বলবে\n• অফলাইনে ক্লাউড সিঙ্ক এরর ফিক্স ও আরও স্মুথ পারফরম্যান্স",
+  "notes_en": "✨ MediCare v1.0.2 Update!\n• Permanent release signing — future updates install directly in-place without uninstalling\n• Restored familiar Bangla 'খেয়েছি ✓' button (English remains 'Take Dose ✓')\n• Natural whole-word medicine name pronunciation in voice reminders (no more letter-by-letter spelling)\n• Smoother offline Firestore cache fallback",
+  "updatedAt": "2026-12-30",
   "forceUpdate": false
 }
