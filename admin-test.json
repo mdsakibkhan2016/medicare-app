@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 1031,
+  "latestVersionCode": 1032,
   "latestVersionName": "1.0.7",
-  "apkUrl": "https://github.com/mdsakibkhan2016/medicare-app/releases/download/build-1031/MediCare-Pro.apk",
+  "apkUrl": "https://github.com/mdsakibkhan2016/medicare-app/releases/download/build-1032/MediCare-Pro.apk",
   "notes_bn": "✨ MediCare v1.0.6 আপডেট!\n• স্টক এডিটে বর্তমান স্টকের পাশেই নতুন '+ রিফিল যোগ' বক্স — হাতে যোগ ছাড়াই অটো স্টক হিসাব (আগে স্টক থাকলে সরাসরি যোগ, ০ থাকলে ব্যাকডেট ডোজ অটো সমন্বয়)\n• ১-ক্লিক অ্যাডমিন অ্যাপ্রুভাল আপডেট সিস্টেম — অ্যাডমিন অ্যাপ্রুভ করলেই কেবল নতুন আপডেট সবার কাছে যাবে\n• আপডেট বা ফোন রিস্টার্টের পরও আপনার সেট করা সব ওষুধের অ্যালার্ম সময় একদম অপরিবর্তিত থাকবে\n• নতুন ফোনে লগইন করলেই সব ওষুধ, হিসাব, পরামর্শ ও অ্যালার্ম স্বয়ংক্রিয়ভাবে ক্লাউড থেকে রিস্টোর হবে\n• শেয়ার কার্ডের সব ডিজাইন থেকে ১০% কমিশন/ছাড় সরিয়ে আরও পরিচ্ছন্ন খরচের কার্ড যুক্ত করা হয়েছে",
   "notes_en": "✨ MediCare v1.0.6 Update!\n• New '+ Refill' box right beside Current Stock in medicine edit — automatic stock addition with zero manual math\n• One-tap Admin-approved release gate — updates roll out to users only after Admin approval\n• Saved alarm schedules stay preserved automatically across app updates and device reboots\n• Full cloud backup & instant alarm restore when signing in on a new device\n• Removed 10% commission/discount lines from all 5 daily medicine & cost share cards for cleaner totals",
   "updatedAt": "2027-01-01",
